@@ -308,3 +308,17 @@ ol {
   outline: 1px solid #fff;
   outline-offset: 2px;
 }
+
+.button,
+.content__card-link {
+  cursor: pointer;
+}
+
+.search-form__label {
+  cursor: pointer;
+}
+
+.result__video-container,
+.content__list-container {
+  position: relative;
+}
