@@ -76,6 +76,11 @@ ol {
 
 .title {
   margin: 0 0 60px;
+  font-size: 80px;
+  line-height: 0.85;
+  text-transform: uppercase;
+  letter-spacing: 0;
+  margin: 0 0 60px;
 }
 
 .content__list-container {
@@ -111,7 +116,7 @@ ol {
 
 .content__video-card {
   display: flex;
-  align-items: flex-start;
+  align-items: stretch;
 }
 
 .content__video-card-description-container {
@@ -119,8 +124,10 @@ ol {
 }
 
 .content__video-card-thumbnail {
-  height: 70px;
-  min-width: 194px;
+  width: 50%;
+  flex-shrink: 0;
+  height: 100%;
+  min-width: unset;
   object-fit: cover;
   object-position: center;
 }
@@ -130,34 +137,29 @@ ol {
 }
 
 .search-form__fieldset-title {
-  font-size: 14px;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 1px;
+  font-size: 18px;
+  font-weight: 400;
+  text-transform: none;
+  letter-spacing: 0;
   margin-bottom: 12px;
 }
 
-.title {
-  font-size: 80px;
-  line-height: 0.85;
-  text-transform: uppercase;
-  letter-spacing: -2px;
-  margin: 0 0 60px;
-}
-
 .content__accent {
-  color: #D9D9D9;
+  color: #545050;
 }
 
 .content__card-link {
   text-decoration: none;
   color: #fff;
+  display: block;
+  cursor: pointer;
 }
 
 .content__video-card-title {
   font-size: 18px;
   font-weight: 700;
   line-height: 1.2;
+  text-transform: uppercase;
   margin: 0 0 8px;
   display: -webkit-box;
   -webkit-line-clamp: 2;
@@ -195,17 +197,19 @@ ol {
   align-items: center;
   gap: 6px;
   width: fit-content;
+  cursor: pointer;
 }
 
 .search-form__textfield {
   appearance: none;
-  width: 100%;
+  width: 225px;
   padding: 8px 0;
   font-family: inherit;
   font-size: 18px;
   color: #fff;
   background-color: transparent;
   border: none;
+  border-top: 1px solid #fff;
   border-bottom: 1px solid #fff;
 }
 
@@ -283,10 +287,6 @@ ol {
   outline-offset: 2px;
 }
 
-.content__card-link {
-  display: block;
-}
-
 .content__card-link_current {
   background-color: #545050;
 }
@@ -307,15 +307,6 @@ ol {
 .content__card-link:focus-visible {
   outline: 1px solid #fff;
   outline-offset: 2px;
-}
-
-.button,
-.content__card-link {
-  cursor: pointer;
-}
-
-.search-form__label {
-  cursor: pointer;
 }
 
 .result__video-container,
